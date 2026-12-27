@@ -1,2 +1,1 @@
-# matikar-ai
-AI, která počítá matiku!
+# matikar-ai ##AI, která počítá matiku!
