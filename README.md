@@ -107,7 +107,7 @@ Každý model dostal stejných **900 úloh** ve třech úrovních:
 
 Sám jsem nečekal, že nejlepší bude malý `1.1-3.7M`. 😅
 
-### 🔍 V čem je který dobrý
+### V čem je který dobrý
 
 | Model | Charakteristika |
 |:---|:---|
