@@ -1,5 +1,10 @@
 <h1 align="center">matikar-ai</h1>
 
+<p align="center">
+  <a href="https://huggingface.co/davidmachek/matikar-ai">
+    <img src="https://img.shields.io/badge/See_on-Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=FFD21E&labelColor=1f2937" alt="See on Hugging Face">
+  </a>
+</p>
 <p align="center"><b>AI, která se učí počítat matiku</b></p>
 
 <p align="center">
