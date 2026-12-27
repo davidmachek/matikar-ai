@@ -1,0 +1,18 @@
+FROM ./matikar.gguf
+TEMPLATE """{{- range .Messages }}
+{{- if eq .Role "user" }}<|user|>{{ .Content }}<|ai|>
+{{- else if eq .Role "assistant" }}
+{{- if .Thinking }}<think>
+{{ .Thinking }}
+</think>
+
+{{ end }}{{ .Content }}<|end|>
+{{- end }}
+{{- end }}"""
+PARAMETER temperature 0
+PARAMETER repeat_penalty 1
+PARAMETER num_gpu 0
+PARAMETER num_ctx 1536
+PARAMETER num_predict 1400
+PARAMETER stop <|end|>
+PARAMETER stop <|user|>
